@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "zphy"
+abstract: "Clean-room pure-Zig phylogenetics and site-conservation toolkit supporting SIMD distances, NJ/BioNJ/BME+NNI, ML Felsenstein pruning (LG/WAG/JTT/JC69/HKY85/GTR+G4), SH-like aLRT, RF distance, and Lean 4 proofs."
+authors:
+  - family-names: "Nagae"
+    given-names: "Tsubasa"
+    orcid: "https://orcid.org/0009-0003-2202-8741"
+    affiliation: "Artificial Intelligence Research Center (AIRC), National Institute of Advanced Industrial Science and Technology (AIST); Graduate School of Medical Life Science, Yokohama City University"
+version: "0.1.0"
+date-released: "2026-12-24"
+license: MIT
+repository-code: "https://github.com/N283T/zphy"
+keywords:
+  - phylogenetics
+  - bioinformatics
+  - formal-verification
+  - lean4
+  - zig

@@ -1,0 +1,21 @@
+{
+  "title": "zphy",
+  "description": "<p>Clean-room pure-Zig phylogenetics and site-conservation toolkit supporting SIMD distances, NJ/BioNJ/BME+NNI, ML Felsenstein pruning (LG/WAG/JTT/JC69/HKY85/GTR+G4), SH-like aLRT, RF distance, and Lean 4 proofs.</p>",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Nagae, Tsubasa",
+      "affiliation": "Artificial Intelligence Research Center (AIRC), National Institute of Advanced Industrial Science and Technology (AIST); Graduate School of Medical Life Science, Yokohama City University",
+      "orcid": "0009-0003-2202-8741"
+    }
+  ],
+  "keywords": [
+    "phylogenetics",
+    "bioinformatics",
+    "formal-verification",
+    "lean4",
+    "zig"
+  ]
+}
