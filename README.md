@@ -1,5 +1,7 @@
 # zphy
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25595769.svg)](https://doi.org/10.5281/zenodo.25595769)
+
 Clean-room MIT pure-Zig 0.17.1 **Phylogenetics & Evolutionary Conservation Engine**, built on [`zbiokit-commons`](https://github.com/N283T/zbiokit-commons) and formally verified in pure Lean 4 (no Mathlib).
 
 ## Features
